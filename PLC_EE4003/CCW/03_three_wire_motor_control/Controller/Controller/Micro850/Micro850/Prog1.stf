@@ -1,0 +1,28 @@
+PROGRAM Prog1
+#info= QLD
+BOF
+
+
+(**)
+
+SOR  [0,1] (**) (**)  XIO  [1,0] (*_IO_EM_DI_00*) (*Stop_PB*)  
+ BST  XIC  [2,0] (*_IO_EM_DI_01*) (*Start_PB*)
+   NXB  XIC  [2,1] (*_IO_EM_DO_00*) (*Motor*)
+ BND
+  OTE  [3,0] (*_IO_EM_DO_00*) (*Motor*)
+EOR [4,0]
+
+
+(**)
+
+SOR  [0,4] (**) (**)  XIC  [1,0] (*_IO_EM_DO_00*) (*Motor*)  OTE  [2,0] (*_IO_EM_DO_01*) (*Green_PL*)
+EOR [3,0]
+
+
+(**)
+
+SOR  [0,6] (**) (**)  XIO  [1,0] (*_IO_EM_DO_00*) (*Motor*)  OTE  [2,0] (*_IO_EM_DO_02*) (*Red_PL*)
+EOR [3,0]
+EOF
+#end_info
+END_PROGRAM

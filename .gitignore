@@ -1,0 +1,10 @@
+# CCW / Visual Studio local cache
+.vs/
+
+# CCW auto-generated project backups
+Controller_Backup.zip
+
+# Not published: course PDF and in-progress capstone projects
+PLC_EE4003/EE_4003__Programmable_Logic_Controller__Lab_Manual_Spring2026__Copy_.pdf
+PLC_EE4003/CCW/Project_Tank/
+PLC_EE4003/CCW/Project_Tank_SIM/

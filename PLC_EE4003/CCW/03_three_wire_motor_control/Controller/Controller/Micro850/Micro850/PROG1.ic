@@ -1,0 +1,18 @@
+_STEP 2 0 1
+__TMPB1 := _NOT _IO_EM_DI_00 
+__EDTB1 := __TMPB1 
+__TMPB1 := __EDTB1 _AND _IO_EM_DI_01 
+__EDTB2 := __TMPB1 
+__TMPB1 := __EDTB1 _AND _IO_EM_DO_00 
+__EDTB3 := __TMPB1 
+__TMPB1 := __EDTB2 _OR __EDTB3 
+_IO_EM_DO_00 := __TMPB1 
+__LG0001 : 
+_STEP 2 0 4
+_IO_EM_DO_01 := _IO_EM_DO_00 
+__LG0002 : 
+_STEP 2 0 6
+__TMPB1 := _NOT _IO_EM_DO_00 
+_IO_EM_DO_02 := __TMPB1 
+__LG0003 : 
+__LG0000 : 
