@@ -1,0 +1,63 @@
+PROGRAM Prog1
+#info= QLD
+BOF
+
+
+(**)
+
+SOR  [0,1] (**) (**)  XIC  [1,0] (*SW0*) (**)  OTE  [2,0] (*Binary_Input.0*) (**)
+EOR [3,0]
+
+
+(**)
+
+SOR  [0,3] (**) (**)  XIC  [1,0] (*SW1*) (**)  OTE  [2,0] (*Binary_Input.1*) (**)
+EOR [3,0]
+
+
+(**)
+
+SOR  [0,5] (**) (**)  XIC  [1,0] (*SW2*) (**)  OTE  [2,0] (*Binary_Input.2*) (**)
+EOR [3,0]
+
+
+(**)
+
+SOR  [0,7] (**) (**)  XIC  [1,0] (*SW3*) (**)  OTE  [2,0] (*Binary_Input.3*) (**)
+EOR [3,0]
+
+
+(**)
+
+SOR  [0,9] (**) (**)  XIC  [1,0] (*SW4*) (**)  OTE  [2,0] (*Binary_Input.4*) (**)
+EOR [3,0]
+
+
+(**)
+
+SOR  [0,11] (**) (**)  XIC  [1,0] (*SW5*) (**)  OTE  [2,0] (*Binary_Input.5*) (**)
+EOR [3,0]
+
+
+(**)
+
+SOR  [0,13] (**) (**)  XIC  [1,0] (*SW6*) (**)  OTE  [2,0] (*Binary_Input.6*) (**)
+EOR [3,0]
+
+
+(**)
+
+SOR  [0,15] (**) (**)  XIC  [1,0] (*SW7*) (**)  OTE  [2,0] (*Binary_Input.7*) (**)
+EOR [3,0]
+
+
+(**)
+
+SOR  [0,17] (**) (**)  FB  [1,0] (*1 gain*) (*1*) ( (*EN:EN*)(**) (**)  , (*i1:*)(*Binary_Input*) (**) ; (*ENO:ENO*)(**) (**)  , (*o1:*)(*Decimal_Value*) (**) )
+EOR [4,0]
+EOF
+#end_info
+#info= ID_MAX
+NextId=1
+#end_info
+END_PROGRAM
