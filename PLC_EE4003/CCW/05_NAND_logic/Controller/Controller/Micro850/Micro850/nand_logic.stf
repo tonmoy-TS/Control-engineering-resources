@@ -1,0 +1,16 @@
+PROGRAM nand_logic
+#info= QLD
+BOF
+
+
+(**)
+
+SOR  [0,1] (**) (**)  
+ BST  XIO  [1,0] (*_IO_P1_DI_00*) (**)
+   NXB  XIO  [1,1] (*_IO_P1_DI_01*) (**)
+ BND
+  OTE  [2,0] (*_IO_P2_DO_00*) (**)
+EOR [3,0]
+EOF
+#end_info
+END_PROGRAM
