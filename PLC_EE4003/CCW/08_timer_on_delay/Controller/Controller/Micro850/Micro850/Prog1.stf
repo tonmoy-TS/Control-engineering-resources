@@ -1,0 +1,30 @@
+PROGRAM Prog1
+#info= QLD
+BOF
+
+
+(**)
+
+SOR  [0,1] (**) (**)  XIC  [1,0] (*_IO_EM_DI_00*) (**)  FB  [2,0] (*TON*) (*TON_1*) ( (*IN:IN*)(**) (**)  , (*PT:PT*)(**) (**) ; (*Q:Q*)(**) (**)  , (*ET:ET*)(**) (**) )
+EOR [5,0]
+
+
+(**)
+
+SOR  [0,4] (**) (**)  XIC  [1,0] (*_IO_EM_DI_00*) (**)  OTE  [2,0] (*_IO_EM_DO_00*) (**)
+EOR [3,0]
+
+
+(**)
+
+SOR  [0,6] (**) (**)  XIC  [1,0] (*_IO_EM_DI_00*) (**)  XIO  [2,0] (*TON_1.Q*) (*Q*)  OTE  [3,0] (*_IO_EM_DO_01*) (**)
+EOR [4,0]
+
+
+(**)
+
+SOR  [0,8] (**) (**)  XIC  [1,0] (*TON_1.Q*) (*Q*)  OTE  [2,0] (*_IO_EM_DO_02*) (**)
+EOR [3,0]
+EOF
+#end_info
+END_PROGRAM
