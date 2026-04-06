@@ -1,0 +1,10 @@
+[BEGIN FB INPUTS]
+I1=micro850.micro850.prog1/ton_1.in,0x12D5,BOOL
+I2=micro850.micro850.prog1/ton_2.in,0x12D5,BOOL
+I3=micro850.micro850.prog1/ton_3.in,0x12D5,BOOL
+I4=micro850.micro850.prog1/ton_4.in,0x12D5,BOOL
+I5=micro850.micro850.prog1/ton_1.pt,0x12E0,TIME
+I6=micro850.micro850.prog1/ton_2.pt,0x12E4,TIME
+I7=micro850.micro850.prog1/ton_3.pt,0x12E8,TIME
+I8=micro850.micro850.prog1/ton_4.pt,0x12E4,TIME
+[END]
