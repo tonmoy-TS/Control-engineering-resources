@@ -1,0 +1,30 @@
+PROGRAM Prog1
+#info= QLD
+BOF
+
+
+(**)
+
+SOR  [0,1] (**) (**)  XIC  [1,0] (*_IO_EM_DI_00*) (*Count_PB1*)  FB  [2,0] (*CTU*) (*Timing_Counter*) ( (*CU:CU*)(**) (**)  , (*RESET:RESE*)(*RESET*) (**)  , (*PV:PV*)(**) (**) ; (*Q:Q*)(**) (**)  , (*CV:CV*)(**) (**) )
+EOR [5,0]
+
+
+(**)
+
+SOR  [0,5] (**) (**)  XIC  [1,0] (*Timing_Counter.Q*) (*Q*)  OTE  [2,0] (*_IO_EM_DO_00*) (*Red_PL*)
+EOR [3,0]
+
+
+(**)
+
+SOR  [0,7] (**) (**)  XIO  [1,0] (*Timing_Counter.Q*) (*Q*)  OTE  [2,0] (*_IO_EM_DO_01*) (*Green_PL*)
+EOR [3,0]
+
+
+(**)
+
+SOR  [0,9] (**) (**)  XIC  [1,0] (*_IO_EM_DI_01*) (*Reset_PB2*)  OTE  [2,0] (*RESET*) (**)
+EOR [3,0]
+EOF
+#end_info
+END_PROGRAM

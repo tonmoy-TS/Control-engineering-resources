@@ -1,0 +1,5 @@
+[BEGIN FB INPUTS]
+I1=micro850.micro850.prog1/timing_counter.cu,0x428,BOOL
+I2=micro850.micro850.prog1/timing_counter.reset,0x478,BOOL
+I3=micro850.micro850.prog1/timing_counter.pv,0x12A0,DINT
+[END]
