@@ -1,0 +1,11 @@
+_STEP 2 0 1
+__EDTB1 := _IO_EM_DI_00 
+_IF _NOT __EDTB1 _GOTO __LAB1 
+__TMPI1 := VALUE_A + VALUE_B 
+TOTAL_VALUE := __TMPI1 
+_GOTO __LAB2 
+__LAB1 : 
+__LAB2 : 
+__MO_PLUS_1 := __EDTB1 
+__LG0001 : 
+__LG0000 : 

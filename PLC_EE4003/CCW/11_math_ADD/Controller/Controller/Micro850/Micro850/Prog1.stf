@@ -1,0 +1,15 @@
+PROGRAM Prog1
+#info= QLD
+BOF
+
+
+(**)
+
+SOR  [0,1] (**) (**)  XIC  [1,0] (*_IO_EM_DI_00*) (*Add_Sw*)  FB  [2,0] (*+*) (*1*) ( (*EN:EN*)(**) (**)  , (*i1:*)(*Value_A*) (**)  , (*i2:*)(*Value_B*) (**) ; (*ENO:ENO*)(**) (**)  , (*o1:*)(*Total_Value*) (**) )
+EOR [5,0]
+EOF
+#end_info
+#info= ID_MAX
+NextId=1
+#end_info
+END_PROGRAM
